@@ -1,0 +1,106 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Tabi · 东京旅行手帐</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#183c40;font:15px/1.65 "PingFang SC",sans-serif;--line:#dfe8e6;--teal:#096d66;--red:#d74827}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer;background:none;border:0;padding:0}button:hover{color:var(--red)}button:disabled{opacity:.35;cursor:default}header,.row,nav,form,.days,.stop{display:flex;align-items:center;gap:14px}header{height:68px;padding:0 3%;border-bottom:1px solid var(--line)}.logo{font:bold italic 33px Georgia;letter-spacing:-2px;margin-right:5px}.push{margin-left:auto}small,.muted{color:#617877;font-size:13px}.primary,.send{background:var(--teal);color:white;padding:9px 17px;border-radius:10px;font-size:14px}.primary:hover,.send:hover{background:#18534f;color:white}main{display:grid;grid-template-columns:clamp(340px,31%,480px) 1fr;height:calc(100dvh - 68px)}aside{background:#f2f7f6;padding:28px 7% 22px;display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--line)}h2,h3,p{margin:0}h2{font-size:19px}h3{font-size:16px}.chat,article{overflow:auto}.chat{flex:1;padding:25px 0}.me{background:#176b64;color:white;padding:14px 17px;margin:0 0 24px 9%;border-radius:17px 17px 3px 17px;overflow-wrap:anywhere}.reply{margin:10px 0 28px;line-height:1.9}.star{color:#e75b35;font-size:22px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.chips button,.pill{font-size:13px;background:white;border:1px solid #d7e3df;border-radius:30px;padding:6px 12px}form{background:white;padding:12px;border-radius:17px;box-shadow:0 3px 14px #123c4110;border:1px solid #d5e2df}form:focus-within{border-color:var(--teal)}input{min-width:0;width:100%;border:0;background:none}form input{outline:none}.send{font:23px Arial;padding:6px 12px;border-radius:12px}article{padding:28px 5% 60px;min-width:0}section{max-width:1090px;margin:auto}.hero{height:196px;position:relative;overflow:hidden;border-radius:20px;background:#ffe8bb}.hero svg{width:100%;height:100%}.title{position:absolute;top:50%;left:5%;transform:translateY(-50%)}h1{font-size:42px;letter-spacing:2px;line-height:1.2;margin:4px 0 12px}.title i{font:italic 24px Georgia}.title p{font-size:14px;font-weight:500}nav{border-bottom:1px solid var(--line);gap:30px;margin:12px 0 22px}nav button{padding:13px 0;color:#607573;white-space:nowrap;border-bottom:3px solid transparent}nav .on{color:var(--teal);border-color:currentColor;font-weight:600}.days{gap:9px;margin-bottom:24px;overflow:auto}.days button{flex:1;border-radius:12px;background:#f2f6f5;padding:9px 12px;min-width:75px;font-weight:600}.days small{display:block;font-weight:400}.days .on{background:#176b64;color:white}.on small{color:#e0f3ee}.stop{position:relative;padding:18px 0;border-bottom:1px solid var(--line)}.stop svg{width:84px;height:64px;flex:none;border-radius:10px}.stop b{font-size:16px}.time{font-weight:bold;font-variant-numeric:tabular-nums}.dot{height:10px;width:10px;border-radius:50%;background:#ed6746;position:relative}.dot:before,.dot:after{content:"";height:45px;width:1px;background:#cfdcd9;position:absolute;left:5px;top:12px}.dot:before{top:auto;bottom:12px}.stop:first-child .dot:before,.stop:last-child .dot:after{display:none}.edit{font-size:21px;padding:6px}.money{font:600 16px Arial;white-space:nowrap}.line{padding:18px 0;border-bottom:1px solid var(--line)}.big{font:bold 32px Arial;margin:12px 0}.bar{display:flex;height:16px;border-radius:8px;overflow:hidden;margin:20px 0}dialog{width:min(390px,92%);border:none;border-radius:18px;color:inherit;padding:26px}dialog::backdrop{background:#082e3666}dialog select,dialog input,.line input{border:1px solid #ccdcd8;border-radius:9px;padding:9px;width:100%;margin:6px 0 16px}.line input{width:105px;margin:0}.danger{color:var(--red)}footer{margin-top:22px}button:focus-visible{outline:2px solid orange;outline-offset:-2px}
+@media(max-width:950px){.stop{gap:9px}.stop svg{width:58px;height:52px}.dot{display:none}article{padding:18px 4%}.hero{height:164px}nav{gap:18px}}
+@media(max-width:760px){body{font-size:14px}header{height:56px;gap:8px}header small,header .brand,.dot{display:none}main{display:flex;flex-direction:column;height:calc(100dvh - 56px)}article{order:-1;flex:1}aside{padding:8px 4% 12px}aside>.row,aside>small{display:none}.chat{flex:none;max-height:80px;padding:0}.chat>*{display:none}.chat .reply:last-child{display:block;margin:0;font-size:13px;line-height:1.55}.chips{margin:7px 0;flex-wrap:nowrap;overflow:auto}.chips button{white-space:nowrap;padding:4px 9px}form{padding:6px 10px}.hero{height:130px}.title i{font-size:17px}h1{font-size:26px}.title p{font-size:12px}nav{justify-content:space-between;gap:6px;margin:4px 0 12px}.days{gap:5px;margin-bottom:13px}.days button{padding:7px 3px;min-width:56px;font-size:13px}.stop{gap:7px;padding:14px 0}.stop b,.money{font-size:14px}.stop small{font-size:11px}.stop svg{width:48px;height:48px}.edit{padding:2px}h2{font-size:17px}.primary{padding:8px 12px}}
+.line .dot:before,.line .dot:after{display:none}@media(max-width:760px){#undo{margin-left:auto}.hero #fade stop:nth-child(2){stop-opacity:1;offset:0.43}}
+</style>
+<header><svg width="36" height="36" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#f56b42"/><path d="M2 26L16 10L23 19L28 15L38 28Q20 47 2 26" fill="#115f59"/><path d="M9 18L16 10L23 19L17 16L14 19L14 16Z" fill="white"/></svg><span class=logo>Tabi</span><span class=brand>旅行手帐</span><small class=push>离线体验版</small><button id=undo onclick="back()">↶ 撤销</button><button class=primary onclick="save()">导出行程 ↓</button></header>
+<main><aside><div class=row><h2>旅行助手</h2><button class="pill push" onclick="resetTrip()">重新规划</button></div><div class=chat id=chat aria-live=polite></div><small>试试这样调整</small><div class=chips id=chips></div><form id=ask><input id=q placeholder="想怎么调整行程？" aria-label="调整行程" maxlength=180 autocomplete=off><button class=send aria-label="发送">↑</button></form></aside>
+<article><section><div class=hero><svg viewBox="0 0 900 210" preserveAspectRatio="none" id=scene>
+<defs><linearGradient id=sky x2="0" y2="1"><stop stop-color="#90cfda"/><stop offset=".73" stop-color="#ffe2ac"/><stop offset="1" stop-color="#f8a67d"/></linearGradient><linearGradient id=fade><stop stop-color="#ffedc8"/><stop offset=".32" stop-color="#ffedc8" stop-opacity=".92"/><stop offset=".62" stop-color="#ffedc8" stop-opacity="0"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0H900V210H0Z"/><circle cx="614" cy="90" r="61" fill="#ff754f"/>
+<path fill="#fff4d5" d="M295 55h94l14-8h46l11 8h78l-35 5H312M651 81h110l21-9h70l12 8h36v5H640"/>
+<path fill="#628c9e" d="M240 165Q386 136 469 66L500 65Q571 132 713 165"/><path fill="#3e7083" d="M488 67L463 127L480 109L471 147L623 155L533 108Z"/><path fill="#fff8df" d="M424 100L469 66L500 65L541 98L504 84L515 106L492 83L481 104L483 82L455 109L464 87Z"/>
+<g stroke="#284f59" fill="none" stroke-width="2"><path d="M521 29q7 0 10 5q3-6 10-7M551 45q5 0 8 4q3-5 8-5M368 80q7 0 10 5q3-6 10-7"/></g>
+<g id=city></g>
+<g transform="translate(736 5)" stroke="#d84626" fill="none"><path d="M0 0V60M-46 182Q-9 130 -4 49H4Q9 130 46 182M-33 164Q0 112 33 164" stroke-width="5"/><path stroke-width="3" d="M-4 61L8 81H-8L12 105H-12L21 131H-21L11 104L-7 81L4 61M-26 145H26"/><path stroke="white" stroke-width="5" d="M0 10V18M0 27V35M-7 74H7M-14 103H14"/><path stroke="#913a29" stroke-width="8" d="M-18 110H18M-8 56H8"/></g>
+<g id=front></g><path fill="url(#fade)" d="M0 0H900V210H0Z"/></svg><div class=title><i>Tokyo, Japan</i><h1 id=heading></h1><p id=meta></p></div></div><nav id=tabs></nav><div id=panel></div><footer><small>单人费用以人民币估算，含示例报价。每站停留 90 分钟，同区交通 15 分钟，跨区 45 分钟。</small></footer></section></article></main>
+<dialog id=modal></dialog>
+<script>
+const $=id=>document.getElementById(id),nums='零一二三四五六七',money=n=>'¥'+n.toLocaleString('zh-CN')
+function skyline(y,c,k){let a='';for(let x=210;x<910;x+=19){let h=10+Math.round(Math.abs(Math.sin(x*k))*40);a+='<path fill="'+c+'" d="M'+x+' '+(y-h)+'h6v-5h7v5h9V210h-22Z"/>';for(let j=5;j<h;j+=9)a+='<path stroke="#ffda99" stroke-width="3" stroke-dasharray="3 4" d="M'+(x+3)+' '+(y-h+j)+'h14"/>'}return a}
+$('city').innerHTML=skyline(168,'#678a91',4)
+$('front').innerHTML=skyline(203,'#234d57',9)+'<path stroke="#153c45" stroke-width="10" d="M340 201L900 187"/>'+Array.from({length:7},(_,i)=>'<g transform="translate('+(412+i*72)+' '+(173-i*1.8)+') rotate(-1.4)"><rect width="71" height="21" rx="4" fill="#fff3d7"/><path stroke="#d7492a" stroke-width="4" d="M0 16H71"/><path stroke="#245363" stroke-width="8" stroke-dasharray="8 3" d="M4 7H68"/></g>').join('')
+const areas=['浅草','秋叶原','涩谷','新宿','上野','台场','银座']
+const spots=[
+['浅草寺',0,0,'雷门与五重塔',0],['仲见世商店街',0,80,'小吃与手工艺',1],['隅田公园',0,0,'沿河拍晴空塔',2],['东京晴空塔',0,115,'日落与城市夜景',3],
+['神田明神',1,0,'神社巡礼',0],['秋叶原电器街',1,200,'动漫与模型店',1],['御茶之水站',1,0,'列车摄影',2],['涩谷十字路口',2,0,'街头摄影',1],['宫下公园',2,40,'咖啡休息',2],['涩谷天空',2,130,'天台观景',3],['新宿御苑',3,25,'庭园散步',2],['东京都厅',3,0,'城市全景',3],['思出横丁',3,95,'居酒屋晚餐',1],['上野公园',4,0,'湖畔散步',2],['东京国立博物馆',4,50,'艺术与历史',0],['阿美横丁',4,120,'伴手礼',1],['台场海滨公园',5,0,'海湾摄影',2],['独角兽高达立像',5,0,'动漫巡礼',3],['东京站',6,0,'红砖建筑',1],['银座中央通',6,150,'购物与甜点',1],['东京塔',6,75,'铁塔夜景',3],['动漫手办店',1,100,'动漫周边',1],['浅草文化观光中心',0,0,'高处俯拍雷门',3]]
+const plans=[[0,1,2,3],[4,5,6],[7,8,9],[10,11,12],[13,14,15],[16,17],[18,19,20]]
+const offers=[[['经济舱 · 转机',1850],['经济舱 · 直飞',2600],['商务舱 · 直飞',4900]],[['上野 · 青旅',240],['浅草 · 商务酒店',620],['银座 · 精品酒店',1050]]]
+const initial=()=>({days:plans.slice(0,5).map(d=>d.slice()),budget:10000,start:10,choices:[1,1]})
+let s=initial(),past=[],day=0,tab=0,drag=null
+const fee=(i,j=s.choices[i])=>offers[i][j][1],sum=a=>a.reduce((v,n)=>v+n,0),cost=d=>sum(d.map(i=>spots[i][2])),travel=(i,j)=>spots[i][1]===spots[j][1]?15:45,minutes=d=>sum(d.slice(1).map((id,i)=>travel(d[i],id))),n=()=>s.days.length
+function costs(){return [fee(0),fee(1)*(n()-1),190*n(),40*n()+sum(s.days.map(d=>minutes(d)/3)),sum(s.days.map(cost))]}
+function times(d){let t=s.start*60;return d.map((id,i)=>{if(i)t+=90+travel(d[i-1],id);return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')})}
+function art(k){return '<svg viewBox="0 0 90 68" preserveAspectRatio="xMidYMid slice"><rect width="90" height="68" fill="'+['#9ed7de','#ffc985','#96d1d8','#495e89'][k]+'"/><circle cx="65" cy="18" r="12" fill="#fff2c4"/>'+[
+'<path fill="#336452" d="M0 30Q19 24 26 55L90 32V68H0"/><path fill="#d84527" d="M18 32H72V68H18"/><path fill="#233f47" d="M4 32Q25 30 45 9Q65 30 86 32L77 37H13M32 42H58V68H32"/><ellipse cx="45" cy="51" rx="9" ry="11" fill="#fa6131"/><path stroke="#fff0c9" stroke-width="4" d="M24 40V68M66 40V68"/>',
+'<path fill="#884938" d="M0 12L35 32V68H0M90 6L55 31V68H90"/><path fill="#344e52" d="M0 5L37 29V36L0 22M90 0L51 29V35L90 20M15 68L44 42L80 68"/><path stroke="#ef532d" stroke-width="13" stroke-dasharray="11 3" d="M14 30V63M75 24V60"/>',
+'<path fill="#427e68" d="M0 28Q16 5 28 35T90 29V68H0"/><path fill="#58a8b1" d="M0 47H90V68H0"/><path stroke="#f6dfb6" stroke-width="3" d="M14 51H47M41 58H77M19 64H34"/><path stroke="#cc4b2e" stroke-width="5" fill="none" d="M0 49Q43 24 90 49"/>',
+'<path fill="#253e57" d="M0 68V32H14V48H30V40H63V52H73V32H90V68"/><path stroke="#ffb55c" stroke-width="4" d="M45 5V46L32 68M45 46L58 68M36 32H54M38 20H52"/><path stroke="#ffd698" stroke-dasharray="4 5" stroke-width="3" d="M0 55H90M0 62H90"/>'][k]+'</svg>'}
+const names=['每日行程','机票住宿','预算明细','路线']
+function render(){
+day=Math.min(day,n()-1);$('undo').disabled=!past.length
+$('heading').textContent='东京'+nums[n()]+'日游'
+$('meta').textContent=n()+' 天 '+(n()-1)+' 晚　·　预算 '+money(s.budget)
+$('tabs').innerHTML=names.map((a,i)=>'<button class="'+(tab===i?'on':'')+'" onclick="tab='+i+';render()">'+a+'</button>').join('')
+let d=s.days[day],c=costs(),total=sum(c),diff=s.budget-total
+let html='<div class=days>'+s.days.map((a,i)=>'<button class="'+(day===i?'on':'')+'" ondragover="event.preventDefault()" ondrop="dropAt('+i+')" onclick="day='+i+';render()">Day '+(i+1)+'<small>'+(a.length?areas[spots[a[0]][1]]:'待安排')+'</small></button>').join('')+'</div>'
+if(tab===0||tab===3){
+html+='<div class=row><h2>第'+nums[day+1]+'天</h2><small>'+d.length+' 站 · 途中 '+minutes(d)+' 分钟</small><button class="pill push" onclick="edit(-1)">＋ 添加</button></div><div>'
+html+=d.map((id,i)=>{let [name,a,v,desc,k]=spots[id];return (tab===3&&i?'<small>↓　'+(travel(d[i-1],id)===15?'步行 15':'跨区交通 45')+' 分钟</small>':'')+'<div class=stop draggable=true ondragstart="drag='+i+';event.dataTransfer.setData(\'text/plain\',drag)" ondragend="drag=null" ondragover="event.preventDefault()" ondrop="dropAt(day,'+i+')"><span class=time>'+times(d)[i]+'</span><span class=dot></span>'+art(k)+'<div><b>'+name+'</b><br><small>'+areas[a]+' · '+desc+'</small></div><span class="money push">'+(v?money(v):'免费')+'</span><button class=edit aria-label="编辑'+name+'" onclick="edit('+i+')">⋯</button></div>'}).join('')+'</div><small>拖到日期可跨天移动，拖到景点可排序。也可以点 ⋯ 编辑。</small>'
+}else if(tab===1){
+html=offers.map((group,i)=>'<h2>'+(i?'住宿 · 每晚':'往返机票 · 上海 ⇄ 东京')+'</h2>'+group.map(([label,v],j)=>'<div class="row line">'+label+'<b class=push>'+money(v)+'</b><button class="'+(s.choices[i]===j?'primary':'pill')+'" onclick="choose('+i+','+j+')">'+(s.choices[i]===j?'已选':'选择')+'</button></div>').join('')+'<br>').join('')+'<button class=primary onclick="tab=2;render()">查看预算 · '+money(total)+'</button>'
+}else{
+let colors=['#146d65','#e46641','#e8ae42','#68a8c3','#776591']
+html='<div class=row><h2>预计总支出</h2><button class="pill push" onclick="command(\'帮我省钱\')">帮我省钱</button></div><div class=big>'+money(total)+'</div><span class="'+(diff<0?'danger':'')+'">'+(diff<0?'超出预算 ':'剩余预算 ')+money(Math.abs(diff))+'</span><div class=bar>'+c.map((v,i)=>'<div style="background:'+colors[i]+';width:'+100*v/total+'%"></div>').join('')+'</div>'+['往返机票','住宿 · '+(n()-1)+' 晚','餐饮 · 每天 ¥190','市内交通','门票与体验'].map((a,i)=>'<div class="row line"><span class=dot style="background:'+colors[i]+'"></span>'+a+'<b class=push>'+money(c[i])+'</b></div>').join('')
+}
+$('panel').innerHTML=html
+$('chips').innerHTML=['预算改成8000','换成三天','晚点出发','增加摄影','帮我省钱','恢复默认'].map(a=>'<button onclick="command(this.textContent)">'+a+'</button>').join('')
+}
+function talk(msg,user=false){let p=document.createElement('div');p.className=user?'me':'reply';p.textContent=msg;if(!user)$('chat').insertAdjacentHTML('beforeend','<div class=row><span class=star>✦</span><b>Tabi</b></div>');$('chat').append(p);$('chat').scrollTop=$('chat').scrollHeight}
+function mark(){past.push(JSON.stringify({s,day,tab}))}
+function done(msg){render();let v=sum(costs());talk(msg+' 预计共 '+money(v)+(v>s.budget?'，超出预算 '+money(v-s.budget):'，还剩 '+money(s.budget-v))+'。')}
+function back(){if(past.length){({s,day,tab}=JSON.parse(past.pop()));done('已撤销上次调整。')}}
+function resetTrip(){mark();s=initial();day=tab=0;done('已恢复五日行程。')}
+function choose(i,j){if(s.choices[i]!==j){mark();s.choices[i]=j;done('已选择'+offers[i][j][0]+'。')}}
+function edit(i){
+let m=$('modal'),id=s.days[day][i]??0
+m.innerHTML='<h2>'+(i<0?'添加景点':'编辑景点')+'</h2><br>景点<select id=spot>'+spots.map(([a,b,c],j)=>'<option value="'+j+'" '+(j===id?'selected':'')+'>'+a+' · '+money(c)+'</option>').join('')+'</select>日期<select id=dest>'+s.days.map((d,j)=>'<option value="'+j+'" '+(j===day?'selected':'')+'>第'+(j+1)+'天</option>').join('')+'</select><p id=warn class=danger></p><div class=row>'+(i>=0?'<button class=danger onclick="removeStop('+i+')">删除</button>':'')+'<button class=push onclick="$(\'modal\').close()">取消</button><button class=primary onclick="applyStop('+i+')">保存</button></div>';m.showModal()}
+function removeStop(i){mark();s.days[day].splice(i,1);$('modal').close();done('已移除景点。')}
+function applyStop(i){let dest=+$('dest').value,id=+$('spot').value;if((dest!==day||i<0)&&s.days[dest].length>=5){$('warn').textContent='每天最多安排五站。';return}mark();if(i>=0)s.days[day].splice(i,1);s.days[dest].splice(dest===day&&i>=0?i:99,0,id);day=dest;$('modal').close();done('已安排'+spots[id][0]+'。')}
+function dropAt(j,k=99){if(drag===null)return;if(day!==j&&s.days[j].length>=5)return talk('每天最多安排五站。');mark();s.days[j].splice(k,0,s.days[day].splice(drag,1)[0]);day=j;drag=null;done('已重新计算出发时间和交通费。')}
+function command(raw){
+talk(raw,true)
+let a=raw.replace(/[，,\s]/g,'').replace(/[零一二三四五六七八九两]/g,x=>x==='两'?2:'零一二三四五六七八九'.indexOf(x))
+if(/恢复默认|重新规划/.test(a))return resetTrip()
+if(/撤销/.test(a))return back()
+if(/大阪|京都旅行|巴黎|北京|上海游/.test(a))return talk('目前只支持东京。可以试试“东京四天，预算八千”。')
+a=a.replace(/(\d+)万(\d)千?/g,(_,x,y)=>String(+x*10000 + +y*1000)).replace(/十([12]?)点/g,(_,v)=>String(10+Number(v))+'点')
+let b=a.match(/预算[^0-9]{0,5}(\d+(?:\.\d+)?)(万|千|k)?/i),t=a.match(/(?:^|[^第\d])(\d+)[天日]/),m=Array.from(a.matchAll(/第(\d+)天/g)).pop(),h=a.match(/(\d+)(?:点|:00)出发/),messages=[]
+if(t&&(+t[1]<1||+t[1]>7)||m&&(+m[1]<1||+m[1]>(t?+t[1]:n())))return talk('可规划 1 至 7 天，请选择行程内的日期。')
+mark()
+if(t){let len=+t[1];s.days=s.days.slice(0,len);while(n()<len)s.days.push(plans[n()].slice());day=tab=0;messages.push('已调整为 '+len+' 天')}
+if(b){s.budget=Math.round(+b[1]*(b[2]==='万'?10000:b[2]?1000:1));tab=2;messages.push('预算设为 '+money(s.budget))}
+if(/省钱|便宜|节省/.test(a)){s.choices=[0,0];tab=2;messages.push('改为转机和青旅')}
+if((h||/晚点|睡懒觉|不想早起|早点|早起/.test(a))&&(!h||+h[1]>=6&&+h[1]<=12)){s.start=h?+h[1]:/晚点|睡懒觉|不想早起/.test(a)?11:8;tab=0;messages.push('每天 '+s.start+' 点出发')}
+let id=spots.findIndex(([name])=>a.includes(name))
+if(id<0)id=/摄影|拍照/.test(a)?22:/动漫/.test(a)?21:-1
+if(id>=0){
+let from=s.days.findIndex(d=>d.includes(id)),to=m?+m[1]-1:Math.min(n()-1,spots[id][1])
+if(/删除|去掉|取消/.test(a)){if(from>=0){s.days[from].splice(s.days[from].indexOf(id),1);messages.push('已删除'+spots[id][0]);day=from;tab=0}}
+else if(from===to||s.days[to].length<5){if(from!==to){if(from>=0)s.days[from].splice(s.days[from].indexOf(id),1);s.days[to].push(id)}day=to;tab=0;messages.push('第 '+(to+1)+' 天安排了'+spots[id][0])}else messages.push('当天已满五站，未添加')
+}
+if(messages.length)return done(messages.join('，')+'。')
+past.pop()
+if(/预算|花费|费用|多少钱/.test(a))tab=2
+else if(/住宿|机票|酒店/.test(a))tab=1
+else if(/路线/.test(a))tab=3
+else if(m||/行程/.test(a))tab=0
+else return talk('我能调整东京行程的天数、预算、出发时间和景点。试试“把浅草寺移到第二天”。')
+if(m)day=+m[1]-1;done('已打开'+names[tab]+'。')
+}
+$('ask').onsubmit=e=>{e.preventDefault();let x=$('q').value.trim();if(x)command(x);$('q').value=''}
+function save(){let lines=[$('heading').textContent,$('meta').textContent,'预计 '+money(sum(costs())),...offers.map((o,i)=>o[s.choices[i]][0]),...s.days.map((d,i)=>'\n第'+(i+1)+'天\n'+d.map((id,j)=>times(d)[j]+' '+spots[id][0]+' '+money(spots[id][2])).join('\n')),'示例价格与模拟时间，仅供体验'];let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'}));link.download='东京行程.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)}
+render();talk('想去东京玩五天，预算一万元。喜欢动漫和摄影，不想早起。',true);talk('每天 10 点出发。第一天沿隅田川拍晴空塔，第二天逛秋叶原。含往返直飞和四晚住宿，预计花费 '+money(sum(costs()))+'。')
+</script></html>

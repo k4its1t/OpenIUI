@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenIUI · 网页交互示例</title>
+<style>
+body{margin:0;color:#1b1c20;font:15px/1.65 system-ui,sans-serif}
+main{max-width:690px;margin:4vh auto;padding:0 18px 40px}
+header,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #eee;padding-bottom:15px}
+header b{font-size:21px;letter-spacing:-.8px}
+small{color:#666}
+nav{margin:22px 0 26px}
+button{font:inherit;color:inherit;border:0;background:transparent;border-radius:50px;padding:7px 14px;cursor:pointer}
+button[aria-pressed=true]{background:#202124;color:white}
+button:hover{box-shadow:0 0 0 1px #bbb}
+#prompt{background:#f2f3f5;width:fit-content;max-width:90%;margin:0 0 22px auto;border-radius:22px;padding:10px 17px}
+footer{border-top:1px solid #eee;margin-top:20px;padding-top:12px}
+</style>
+<main>
+<header><b>OpenIUI</b><small>网页组件 · 本地演示</small></header>
+<nav aria-label="示例"></nav>
+<div id="prompt"></div>
+<open-iui id="answer" theme="light" allow-programs></open-iui>
+<footer><small id="note">所有计算均在浏览器内完成。</small></footer>
+</main>
+<script src="./openiui.js"></script>
+<script src="./examples.js"></script>
+<script>
+const answer=document.querySelector('open-iui'),nav=document.querySelector('nav')
+const questions={'自由绘图':'贝塞尔曲线的形状是怎么变化的？','选座器':'可以让我试着选几个座位吗？','旅行预算':'帮我算算去东京要花多少钱。'}
+for(const [name,prompt] of Object.entries(questions)){
+ const button=document.createElement('button')
+ button.textContent=name
+ button.onclick=()=>{
+  for(const b of nav.children)b.setAttribute('aria-pressed',String(b===button))
+  document.querySelector('#prompt').textContent=prompt
+  answer.setAttribute('message-id',name)
+  answer.content=window.demoSpecs[name]
+  document.querySelector('#note').textContent='所有计算均在浏览器内完成。'
+ }
+ nav.append(button)
+}
+answer.addEventListener('openiui-change',e=>{document.querySelector('#note').textContent='网页收到控件更新　'+JSON.stringify(e.detail.values)})
+nav.firstElementChild.click()
+</script></html>

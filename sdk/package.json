@@ -1,0 +1,19 @@
+{
+  "name": "@openiui/react",
+  "version": "0.4.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./core": "./core.js"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "files": [
+    "*.js",
+    "*.d.ts"
+  ]
+}

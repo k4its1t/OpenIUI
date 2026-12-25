@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>OpenIUI · 本地体验</title
+  ><link rel="stylesheet" href="style.css" />
+  <body style="max-width: 740px; margin: 32px auto; padding: 0 18px">
+    <header>OpenIUI<small>本地体验 · 无需登录</small></header>
+    <p>
+      <a href="https://chat.deepseek.com/" target="_blank" rel="noopener"
+        >DeepSeek</a
+      >　<a href="https://gemini.google.com/app" target="_blank" rel="noopener"
+        >Gemini</a
+      >　<a href="https://claude.ai/new" target="_blank" rel="noopener"
+        >Claude</a
+      >
+    </p>
+    <p>选择示例，或者将网页中未识别的 OpenIUI 代码块粘贴到下方手动预览。</p>
+    <div id="examples"></div>
+    <div id="root"></div>
+    <textarea
+      rows="6"
+      id="raw"
+      placeholder="粘贴 JSON 或带代码围栏的回答"
+      style="width: 100%; margin: 16px 0"
+    ></textarea
+    ><button id="render">手动预览</button><span id="error"></span>
+    <script src="demo.js"></script>
+  </body>
+</html>

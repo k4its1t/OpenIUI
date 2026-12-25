@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><title>OpenIUI</title
+  ><link rel="stylesheet" href="style.css" />
+  <body class="popup">
+    <header>
+      <svg
+        width="25"
+        height="25"
+        viewBox="0 0 32 32"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.1"
+      >
+        <ellipse cx="16" cy="16" rx="6" ry="14" />
+        <ellipse cx="16" cy="16" rx="6" ry="14" transform="rotate(45 16 16)" />
+        <ellipse cx="16" cy="16" rx="6" ry="14" transform="rotate(90 16 16)" />
+        <ellipse
+          cx="16"
+          cy="16"
+          rx="6"
+          ry="14"
+          transform="rotate(135 16 16)"
+        /></svg
+      >OpenIUI<small>0.1.0</small>
+    </header>
+    <label class="row"
+      ><b id="site">交互式回答</b
+      ><input id="enabled" type="checkbox" aria-label="启用当前站点" disabled
+    /></label>
+    <p class="muted" id="status" role="status">正在检查页面…</p>
+    <button class="primary" id="copy">复制生成指令</button
+    ><button id="scan" disabled>重新扫描 · 显示浮钮</button>
+    <button id="demo">打开本地体验页 ↗</button>
+    <small
+      >先输入问题，再点页面右下角的
+      OpenIUI，检查草稿后手动发送。扩展不会替你发送消息。</small
+    >
+    <script src="popup.js"></script>
+  </body>
+</html>

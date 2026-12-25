@@ -1,0 +1,13 @@
+node_modules/
+*.tgz
+mcp.local.json
+test-browser.html
+.DS_Store
+.env*
+/openiui.mjs
+/Playground.html
+/sdk/worker-source.js
+/mcp/widget.html
+/mcp/core.js
+/web/openiui.js
+/web/examples.js

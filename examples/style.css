@@ -1,0 +1,249 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    14px/1.55 system-ui,
+    "PingFang SC",
+    sans-serif;
+}
+.shell {
+  --bg: white;
+  --ink: #171717;
+  --sub: #686868;
+  --line: #e6e6e6;
+  --soft: #f3f3f3;
+  color: var(--ink);
+  background: var(--bg);
+  min-height: 100dvh;
+}
+.dark {
+  --bg: #161826;
+  --ink: #fafafa;
+  --sub: #b3b4c0;
+  --line: #34374a;
+  --soft: #292c3e;
+  color-scheme: dark;
+}
+header,
+nav,
+.brand,
+.actions,
+.row,
+button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+header {
+  height: 64px;
+  padding: 0 24px;
+}
+.brand {
+  font-size: 20px;
+  letter-spacing: -0.8px;
+  font-weight: 630;
+}
+button {
+  border: 0;
+  background: none;
+  color: inherit;
+  border-radius: 30px;
+  cursor: pointer;
+  padding: 8px 12px;
+  font: inherit;
+  white-space: nowrap;
+  justify-content: center;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+button:hover,
+nav button[aria-pressed="true"] {
+  background: var(--soft);
+  color: var(--ink);
+}
+nav button[aria-pressed="true"] {
+  font-weight: 600;
+}
+button.icon {
+  padding: 9px;
+}
+.outline {
+  border: 1px solid var(--line);
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.end {
+  margin-left: auto;
+}
+main {
+  max-width: 744px;
+  padding: 0 24px 36px;
+  margin: auto;
+}
+nav {
+  justify-content: center;
+  gap: 8px;
+  color: var(--sub);
+  margin: 6px 0 32px;
+}
+.question {
+  width: fit-content;
+  max-width: 90%;
+  margin: 0 0 24px auto;
+  padding: 11px 19px;
+  background: var(--soft);
+  font-size: 16px;
+  border-radius: 24px;
+  line-height: 1.55;
+}
+.actions {
+  color: var(--sub);
+  margin-top: 12px;
+  gap: 1px;
+  font-size: 13px;
+}
+.actions small {
+  margin-left: 10px;
+  font-size: 13px;
+}
+.cursor {
+  display: block;
+  width: 10px;
+  height: 10px;
+  background: currentColor;
+  border-radius: 50%;
+  margin: 10px 0;
+}
+.editing {
+  padding-right: min(39vw, 550px);
+}
+aside {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(39vw, 550px);
+  border-left: 1px solid var(--line);
+  background: var(--bg);
+  z-index: 5;
+}
+aside .row {
+  padding: 12px 18px;
+}
+textarea,
+.state {
+  font:
+    13px/1.65 Menlo,
+    monospace;
+  padding: 16px 20px;
+  color: inherit;
+  border: 1px solid var(--line);
+  border-width: 1px 0;
+  background: var(--soft);
+}
+textarea {
+  flex: 1;
+  resize: none;
+  outline-offset: -2px;
+}
+.state {
+  max-height: 125px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  background: none;
+  border-top: 0;
+}
+@media (max-width: 950px) {
+  .editing {
+    padding-right: 0;
+    padding-bottom: 52dvh;
+  }
+  aside {
+    inset: auto 0 0;
+    width: 100%;
+    height: 51dvh;
+    box-shadow: 0 -6px 24px #0001;
+    border-top: 1px solid var(--line);
+  }
+  aside .row,
+  .state {
+    padding: 6px 12px;
+  }
+}
+@media (max-width: 650px) {
+  header {
+    padding: 0 13px;
+    height: 56px;
+  }
+  .brand {
+    font-size: 18px;
+  }
+  main {
+    padding: 0 16px 30px;
+  }
+  nav {
+    margin: 10px -8px 24px;
+    gap: 0;
+    justify-content: space-around;
+  }
+  nav button {
+    font-size: 13px;
+    gap: 4px;
+    padding: 7px 8px;
+  }
+  nav svg {
+    width: 15px;
+  }
+  .question {
+    font-size: 15px;
+    padding: 10px 15px;
+    margin-bottom: 18px;
+  }
+  .actions {
+    flex-wrap: wrap;
+  }
+  .shell .oiui {
+    font-size: 15px;
+    gap: 14px;
+  }
+  .shell .oi-sky canvas {
+    height: 210px;
+  }
+}
+@media (max-width: 410px) {
+  nav svg {
+    display: none;
+  }
+}
+nav {
+  flex-wrap: wrap;
+}
+@media (max-width: 540px) {
+  nav button {
+    font-size: 12px;
+    padding: 6px 5px;
+  }
+  nav svg {
+    display: none;
+  }
+}
+aside button[aria-pressed="true"] {
+  background: var(--soft);
+  font-weight: 600;
+}
+aside .apply {
+  color: var(--bg);
+  background: var(--ink);
+}
+@media (max-width: 600px) {
+  nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+  }
+}
